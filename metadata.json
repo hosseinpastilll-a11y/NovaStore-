@@ -1,0 +1,6 @@
+{
+  "name": "NovaStore",
+  "description": "Premium digital gaming marketplace for Minecraft plugins, mods, utility clients, resource packs, and server configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
